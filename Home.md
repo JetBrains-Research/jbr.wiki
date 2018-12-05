@@ -28,20 +28,11 @@ Main browser window areas are:
 
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/jbr_overview.jp2)
 
+Information about current genome range and chromosome:
 
+![alt text](https://github.com/JetBrains-Research/images/jbr_overview_genome_range.jp2)
 
-Browser Sessions
-----------------
-
-### New Session
-
-### Open Existing Session
-
-* local
-* from URL
-
-### Save Session
-
+[Browser Sessions](https://github.com/JetBrains-Research/jbr/wiki/BrowserSessions)
 
 Open Files
 ----------
