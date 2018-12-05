@@ -35,70 +35,29 @@ Information about current genome range and chromosome:
 [Browser Sessions](https://github.com/JetBrains-Research/jbr/wiki/Browser-Sessions)
 -----------------------------------------------------------------------------------
 
+[Load Tracks](https://github.com/JetBrains-Research/jbr/wiki/Load-Tracks)
+-----------------------------------------------------------------------------------
 
-Open Files
-----------
+[Open Genome Location](https://github.com/JetBrains-Research/jbr/wiki/Open-Genome-Location)
+-----------------------------------------------------------------------------------
 
-* supported files
-* open files + windows file type mask notes
-* open from URL
-* recommended formats BigWig, BigBed, BED-like
+[Navigation](https://github.com/JetBrains-Research/jbr/wiki/Navigation)
+-----------------------------------------------------------------------------------
 
-Go to Location
---------------
+[Track Options](https://github.com/JetBrains-Research/jbr/wiki/Track-Options)
+-----------------------------------------------------------------------------------
 
-* chr location
-* gene
-* auto-completion
-
-Navigation
-----------
-* Zoom In/Out
-* Zoom to Selection
-* Scroll Left
-* Scroll Right
-* Move pointer
-
-Track Options
--------------
-
-* rename
-* change color
-* change height
-* auto scale
-* scale max, min
-* Remove
-* About
-* Show source file
-
-### BED-like tracks
-* region color
-* region label
-* region score column
-* score as transparency label
-
-### BIGWIG tracks
-* Scale - log, ..
-
-Genes Track View
-----------------
+[Genes Track View](https://github.com/JetBrains-Research/jbr/wiki/Genes-Track-View)
+-----------------------------------------------------------------------------------
 
 Advanced Features
 =================
 
-Span Tuning
------------
+[Span Tuning](https://github.com/JetBrains-Research/jbr/wiki/Span-Tuning)
+-----------------------------------------------------------------------------------
 
-* annotations
-* tune (menu, context menu)
-* save (menu, context menu)
-* annotate tutorial
+[Score Filtering](https://github.com/JetBrains-Research/jbr/wiki/Score-Filtering)
+-----------------------------------------------------------------------------------
 
-Score filtering
-----------
-
-'bed tuning'
-
-
-Tracks Overlap
---------------
+[Tracks Overlap](https://github.com/JetBrains-Research/jbr/wiki/Tracks-Overlap)
+-----------------------------------------------------------------------------------

@@ -1,12 +1,16 @@
 Browser Sessions
-----------------
+================
 
-### New Session
+Coming soon...
 
-### Open Existing Session
+New Session
+-----------
+
+Open Existing Session
+---------------------
 
 * local
 * from URL
 
-### Save Session
-
+Save Session
+------------
