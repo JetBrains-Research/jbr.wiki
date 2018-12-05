@@ -30,9 +30,9 @@ Main browser window areas are:
 
 Information about current genome range and chromosome:
 
-![alt text](https://github.com/JetBrains-Research/images/jbr_overview_genome_range.jp2)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/jbr_overview_genome_range.jp2)
 
-[Browser Sessions](https://github.com/JetBrains-Research/jbr/wiki/BrowserSessions)
+[Browser Sessions](https://github.com/JetBrains-Research/jbr/wiki/Browser-Sessions)
 
 Open Files
 ----------
