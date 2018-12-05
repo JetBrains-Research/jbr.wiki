@@ -22,7 +22,7 @@ Main browser window parts are:
 * Actions tool bar
 * Tracks panel
 
-![alt text](https://github.com/JetBrains-Research/jbr/images/jbr_overview.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/jbr_overview.png)
 
 
 Browser Sessions
