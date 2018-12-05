@@ -33,6 +33,8 @@ Information about current genome range and chromosome:
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/jbr_overview_genome_range.jp2)
 
 [Browser Sessions](https://github.com/JetBrains-Research/jbr/wiki/Browser-Sessions)
+-----------------------------------------------------------------------------------
+
 
 Open Files
 ----------
