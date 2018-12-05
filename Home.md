@@ -12,10 +12,18 @@ About
 Installation
 ============
 
+See [Installation](https://artyomovlab.wustl.edu/aging/jbr.html#jbr-installation) section at JBR home page.
+
 Basic Features
 ==============
 
-* browser frame overview
+Main browser window parts are:
+* Information about current genome range and chromosome
+* Actions tool bar
+* Tracks panel
+
+![alt text](https://github.com/JetBrains-Research/jbr/images/jbr_overview.png)
+
 
 Browser Sessions
 ----------------
