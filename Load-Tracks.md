@@ -42,7 +42,7 @@ Load Track by URL
 
 * Use `Main Menu | File | Load URL(s)....`.
 
-  Supported file formats: BigWig, BigBed, BED-like files
+  Supported file formats: BigWig, BigBed, BED-like files. Enter one URL or several URLS each on new line.
   
   ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/load_tracks/load_from_url.jp2)
   
