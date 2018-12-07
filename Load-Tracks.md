@@ -1,7 +1,7 @@
 Load Tracks
 =============
 
-JBR allows to visualize data in one of following formats:
+JBR allows to visualize data in one of the following formats:
 * Signal Profile files
   * [BigWig] format `*.bigWig`, `*.bw`,
   * [Wig] format `*.wig`
@@ -42,7 +42,7 @@ Load Track by URL
 
 * Use `Main Menu | File | Load URL(s)....`.
 
-  Supported file formats: BigWig, BigBed, BED-like files. Enter one URL or several URLS each on new line.
+  Supported file formats: BigWig, BigBed, BED-like files. Enter one URL or several URLs each on a new line.
   
   ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/load_tracks/load_from_url.jp2)
   
@@ -50,13 +50,13 @@ Load Track by URL
 File Formats Recommendations:
 -------------------------
 
-* If you want to share you session and track files in the Internet it is recommended to use [BigWig] file format for signal tracks (e.g. reads coverage track) and [BigBed] files for peak files. These formats are optimized for network access and will allow to work browser smoothly.
+* If you want to share your session and track files on the Internet it is recommended to use [BigWig] file format for signal tracks (e.g. reads coverage track) and [BigBed] files for peak files. These formats are optimized for network access and will allow working browser smoothly.
 
 * JBR doesn't support large BED files with reads data. It's recommended to convert these files to reads coverage signal in [BigWig] format or to [BigBed] files.
 
-* For large BED-like files (more than 20 mb) with peaks data it is recommended to convert them to [BigBed] format to get smoother user experience while working with JBR.
+* For large BED-like files (more than 20 MB) with peaks data, it is recommended to convert them to [BigBed] format to get smoother user experience while working with JBR.
 
-* If you need to work with large sessions (more than 50 peaks files) it is also recommended to convert your BED-like files to [BigBed] format. Loading files in this format requires much less memory and you can open sessions with more that 200 files in it.
+* If you need to work with large sessions (more than 50 peaks files) it is also recommended to convert your BED-like files to [BigBed] format. Loading files in this format requires much less memory and you can open sessions with more than 200 files in it.
 
 BAM files could be converted to BigWig using [bamCoverage](https://deeptools.readthedocs.io/en/develop/content/tools/bamCoverage.html). The alternative way is to convert BAM to BedGraph using [genomeCoverageBed](https://bedtools.readthedocs.io/en/latest/content/tools/genomecov.html?highlight=genomeCoverage) from [BedTools](https://github.com/arq5x/bedtools2) package. Then convert BedGraph to BigWig using `bedGraphToBigWig` tool from [UCSC utilities]. 
 
