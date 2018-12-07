@@ -1,7 +1,7 @@
 Open Genome Location
 =====================
 
-You can enter desired location in Current Range field. Mouse click the field or use  `Main Menu | Navigation | Open Location ...` action.
+You can enter a desired location in Current Range field. Mouse click the field or use  `Main Menu | Navigation | Open Location ...` action.
   
   ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/open_location/goto_location_field.jp2)
 
@@ -28,7 +28,7 @@ Open Gene Name
 * Press `Enter` / `Return` keyboard key or click `Go` button
 
 
-If you you get warning `Unknown location` try some alternative gene name, e.g use [GeneCards](https://www.genecards.org) to find aliases.
+If you get warning `Unknown location` try some alternative gene name, e.g use [GeneCards](https://www.genecards.org) to find aliases.
   
   
 Example: "CD16" gene name isn't supported.
@@ -57,7 +57,7 @@ Multiple Locations Mode
 
 You can view several genome regions side by side in JBR browser. 
 
-* Enter several genes or chromosome ranges names. Items should be coma, semicolon or space separated.  
+* Enter several genes or chromosome ranges names. Items should be comma, semicolon or space separated.  
     
     Example:
     * `actb, cd19, cd14, FCGR3A`
@@ -73,7 +73,7 @@ You can view several genome regions side by side in JBR browser.
   ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/open_location/multiple_locs.jp2)
 
 
-Also you can use predefined locations sets
+Also, you can use predefined locations sets
   * `genes`: All genes bodies, splicing variants are grouped together
   * `transcript`: All genes transcripts (splicing variants are considered as different locations)
   * `tss`: All genes transcripts promoters area (transcription start site +/- 2000 bp)
@@ -84,7 +84,7 @@ Also you can use predefined locations sets
   * `repeats`, `non_repeats`: DNA Repeats locations
   * `cpg_islands`: CpG islands
 
-Additionally for TSS / TES you could specify custom upstream/downstream offset.
+Additionally, for TSS / TES you could specify custom upstream/downstream offset.
   * `tss[-2000..100]:`: Is region `[TSS - 2000 bp .. TSS + 100 bp]`, where TSS transcription start site.
   * `tes[500]`: Is region `[TES - 500 bp .. TES + 500 bp]`, where TES is transcription end site.
 
