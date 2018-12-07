@@ -24,7 +24,7 @@ New Session
 Open Existing Session
 ---------------------
 
-* You can load session from local file, URL or one of ten recent sessions.
+* You can load session from a local file, URL or one of ten recent sessions.
    * To load from file use `Main Menu | File | Open Session...`.
    * To load from URL use `Main Menu | File | Load URL(s)....`.
    
@@ -35,7 +35,7 @@ Open Existing Session
      ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/sessions/recent_sessions.jp2)
 
 
-* Wait until session has been loaded.
+* Wait until the session has been loaded.
 
   ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/sessions/session_loading.jp2)
 
