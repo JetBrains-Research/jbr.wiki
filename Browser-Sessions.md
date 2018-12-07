@@ -1,7 +1,7 @@
 Browser Sessions
 ================
 
-JBR allows to save its state to a session file and re-open it in future. JBR browser sessions are files in YAML format with suffix *.yaml. Also, limited support of IGV browser XML sessions is available. 
+JBR allows to save its state to a session file and re-open it in future. JBR browser sessions are files in YAML format with suffix *.yaml. Also, limited support of [IGV] browser XML sessions is available. 
 
 New Session
 -----------
@@ -42,3 +42,5 @@ Open Existing Session
 Save Session
 ------------
 * Use `Main Menu | File | Save Session As...` to save session using current or new name.
+
+[IGV]:[http://software.broadinstitute.org/software/igv]
