@@ -2,7 +2,7 @@ Navigation
 ==========
 
 Current chromosome range is shown in the text field between genome assembly version and `Go` button.
-If range is less than whole chromosome, current range window is also shown on the cytobands track.
+If the range is less than the whole chromosome, current range window is also shown on the cytobands track.
 
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/range.jp2)
 
@@ -16,7 +16,7 @@ Zoom In
 
 You could zoom into the genome data using any of the 3 options:
 
-* Click `Zoom In` button in toolbar.
+* Click `Zoom In` button in the toolbar.
     
     ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/zoom_in.jp2)
 
@@ -27,7 +27,7 @@ Zoom Out
 -----------
 You could zoom into the genome data using any of the 3 options:
 
-* Click `Zoom Out` button in toolbar.
+* Click `Zoom Out` button in the toolbar.
 
     ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/zoom_out.jp2)
 
@@ -44,11 +44,11 @@ You could select the range of interest in browser and zoom into it. E.g. let's z
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/scroll_to_selection_1.jp2)
 
 
-* To select region: Hold `Shift` keyboard key + Hold Left Mouse Button + Move Mouse
+* To select a region: Hold `Shift` keyboard key + Hold Left Mouse Button + Move Mouse
 
     ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/scroll_to_selection_2.jp2)
 
-* To zoom into selection: release mouse
+* To zoom into the selection: release mouse
 
     ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/scroll_to_selection_3.jp2)
 
