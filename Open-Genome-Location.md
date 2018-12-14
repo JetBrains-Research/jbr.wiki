@@ -91,8 +91,8 @@ Additionally, for TSS / TES you could specify custom upstream/downstream offset.
 
 All genes aligned side by side are too long for rendering, you need to zoom in.
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/open_location/genes_loc.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/open_location/genes_loc.jp2)
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/open_location/genes_loc_zoomed.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/open_location/genes_loc_zoomed.jp2)
 
 [Ensembl]:[http://www.ensembl.org]
