@@ -38,22 +38,29 @@ You could zoom into the genome data using any of the 3 options:
 Zoom to Selection
 -----------
 
-You could select the range of interest in browser and zoom into it. E.g. let's zoom into 'ACTB' gene.
+You could select the range of interest in browser and zoom into it. E.g. let's zoom into `ACTB` gene.
 
 
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/scroll_to_selection_1.jp2)
 
+To zoom into desired region:
 
-* To select a region: Hold `Shift` keyboard key + Hold Left Mouse Button + Move Mouse
-
+  * Hold `Shift` keyboard key + Hold Left Mouse Button + Move Mouse to select the region
+  
     ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/scroll_to_selection_2.jp2)
-
-* To zoom into the selection: release mouse
+    
+  * Release Mouse Button to zoom into the selection
 
     ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/scroll_to_selection_3.jp2)
 
-    P.S.: In `Peaks Annotation Mode` to zoom into selection you need additionally click `Zoom To Selection` button
+The another way to zoom into the region is:
+
+  * Hold `Shift` + `Alt` (MacOS: `Shift` + `Option  ⌥`) keyboard key + Hold Left Mouse Button + Move Mouse to select the region
+  
+    ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/scroll_to_selection_2.jp2)
     
+  * Click `Zoom To Selection` button
+
     ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/zoom_to_selection.jp2)
 
 
@@ -103,6 +110,14 @@ Go Forward
 Go to the next range in commands history (like "redo" in text editors).
 
 * Use `Main Menu | Navigation | Forward`.
+
+
+Highlight Region
+-------------
+
+  * Hold `Shift` + `Alt` (MacOS: `Shift` + `Option  ⌥`) keyboard key + Hold Left Mouse Button + Move Mouse to select the region
+  
+    ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/scroll_to_selection_2.jp2)
 
 
 Aim Pointer
