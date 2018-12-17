@@ -20,13 +20,18 @@ Open Chromosome Range
 Open Gene Name
 --------------
 
-* Enter gene name or [Ensembl](http://www.ensembl.org) gene id, e.g. `actb` or `ENSG00000075624`.
+* Enter gene name or [Ensembl](http://www.ensembl.org) gene id, e.g. `cd19` or `ENSG00000177455`.
 
   All gene names from [Ensembl] [GTF](https://www.ensembl.org/info/website/upload/gff.html) genes markup are supported. How to find which GTF file is used see in [Genes Track View](https://github.com/JetBrains-Research/jbr/wiki/Genes-Track-View) section. 
 
 
 * Press `Enter` / `Return` keyboard key or click `Go` button
+  As as result `cd19` gene will be shown and all other genes will be grayed out  
+  
+  ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/open_location/goto_gene.jp2)
 
+  Press `Esc` keyboard key to make other genes not grayed. 
+    
 
 If you get warning `Unknown location` try some alternative gene name, e.g use [GeneCards](https://www.genecards.org) to find aliases.
   
