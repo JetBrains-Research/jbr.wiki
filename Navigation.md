@@ -115,7 +115,7 @@ Go to the next range in commands history (like "redo" in text editors).
 Highlight Region
 -------------
 
-  * Hold `Shift` + `Alt` (MacOS: `Shift` + `Option  ⌥`) keyboard key + Hold Left Mouse Button + Move Mouse to select the region
+  * Hold `Shift` + `Alt` (MacOS: `Shift` + `Option ⌥`) keyboard key + Hold Left Mouse Button + Move Mouse to select the region
   
     ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/navigation/scroll_to_selection_2.jp2)
 
