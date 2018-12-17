@@ -35,17 +35,27 @@ Information about current genome range and chromosome:
 [Browser Sessions](https://github.com/JetBrains-Research/jbr/wiki/Browser-Sessions)
 -----------------------------------------------------------------------------------
 
+This section shows how to create new sessions, save them and load existing ones.
+
 [Load Tracks](https://github.com/JetBrains-Research/jbr/wiki/Load-Tracks)
 -----------------------------------------------------------------------------------
+
+This section shows how to load tracks of different types into JBR.
 
 [Open Genome Location](https://github.com/JetBrains-Research/jbr/wiki/Open-Genome-Location)
 -----------------------------------------------------------------------------------
 
+This section shows how to open desired genome location or gene.  
+
 [Navigation](https://github.com/JetBrains-Research/jbr/wiki/Navigation)
 -----------------------------------------------------------------------------------
 
+This section shows how to scroll, zoom genome data and select regions.
+
 [Track Options](https://github.com/JetBrains-Research/jbr/wiki/Track-Options)
 -----------------------------------------------------------------------------------
+
+This section shows basic tracks operations available in context menu and how to reorder tracks.
 
 [Genes Track View](https://github.com/JetBrains-Research/jbr/wiki/Genes-Track-View)
 -----------------------------------------------------------------------------------
