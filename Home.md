@@ -60,6 +60,9 @@ This section shows basic tracks operations available in context menu and how to 
 [Genes Track View](https://github.com/JetBrains-Research/jbr/wiki/Genes-Track-View)
 -----------------------------------------------------------------------------------
 
+This sections shows Genes track features.
+
+
 Advanced Features
 =================
 
