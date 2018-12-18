@@ -288,6 +288,7 @@ You could choose whether to show region Score or Name using `Region Label` subme
 E.g., region score is used instead of region name.
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/tracks_options/bed_label_score.jp2)
 
+#### Region Score Column
 BED format assumes that scores are stored in the fifth column. You could choose any other column using `Region Score Column` submenu. It could be useful if you know which column contains p-value or q-value and you'd like to visualize them in the browser.
 
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/tracks_options/bed_label_score_cmenu.jp2)
