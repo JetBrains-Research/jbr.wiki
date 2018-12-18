@@ -74,6 +74,8 @@ This section shows how to do semi-supervised peak calling in JBR.
 [Score Filtering](https://github.com/JetBrains-Research/jbr/wiki/Score-Filtering)
 -----------------------------------------------------------------------------------
 
+This section shows how to do score filtering in semi-supervised-like way.
+
 [Tracks Overlap](https://github.com/JetBrains-Research/jbr/wiki/Tracks-Overlap)
 -----------------------------------------------------------------------------------
 
