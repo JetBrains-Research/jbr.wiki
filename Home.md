@@ -74,3 +74,5 @@ Advanced Features
 
 [Tracks Overlap](https://github.com/JetBrains-Research/jbr/wiki/Tracks-Overlap)
 -----------------------------------------------------------------------------------
+
+This section demonstrates how to check tracks consistency using overlap metric.
