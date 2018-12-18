@@ -69,13 +69,13 @@ Load SPAN model tracks using `Main Menu | File | Load SPAN Model...`.
  
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/load_span_model_menu.jp2)
 
-In order to visualize SPAN model track JBR performs peak calling using default SPAN options parameters (FDR 1.0e-6, GAP 5). Default parameters could not match your data and you need to run tuning procedure to get best result.
+In order to visualize SPAN model track, JBR performs peak calling using default SPAN options parameters (FDR 1.0e-6, GAP 5). Default parameters could not match your data and you need to run tuning procedure to get the best result.
 
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/span_defaults.jp2)
 
 Tune SPAN Model
 ---------------
-Select SPAN tracks and use `Tune SPAN models` context menu action to tune SPAN models on annotated regions. Also you could use `Main Menu | Annotate | Tune SPAN Models...` action to tune all SPAN models loaded in JBR browser.
+Select SPAN tracks and use `Tune SPAN models` context menu action to tune SPAN models on annotated regions. Also, you could use `Main Menu | Annotate | Tune SPAN Models...` action to tune all SPAN models loaded in JBR browser.
 
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/span_tuning_menu.jp2)
 
@@ -83,7 +83,7 @@ JBR shows progress while tuning tracks:
 
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/tuning_progress.jp2)
 
-Finally you will get tuned tracks:
+Finally, you will get tuned tracks:
 
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/result.jp2)
 
@@ -91,11 +91,11 @@ Export Peaks from JBR
 ---------------
 
 After tuning please export peaks to BED file using `Export SPAN model peaks...` action in SPAN track context menu or using `Main Menu | Annotate | Export SPAN Peaks...`. 
-If one SPAN track is selected JBR suggest to specify output file name. If several SPAN tracks are selected JBR asks to specify output folder.  
+If one SPAN track is selected JBR suggests to specify an output file name. If several SPAN tracks are selected JBR asks to specify an output folder.  
 
 About Track
 -----
-About SPAN track action includes additional information about mismatched annotations number for tuned track
+About SPAN track action includes additional information about mismatched annotations number for the tuned track
 
 ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/about.jp2)
 
