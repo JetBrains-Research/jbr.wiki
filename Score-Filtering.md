@@ -1,7 +1,7 @@
 Score filtering
 ===============
 
-JBR allows to perform filtering using approach similar to [Span Tuning](https://github.com/JetBrains-Research/jbr/wiki/Span-Tuning)
+JBR supports BED-like and BigBed files filtering using an approach similar to [Span Tuning](https://github.com/JetBrains-Research/jbr/wiki/Span-Tuning)
 section. 
 
 After you've annotated confident peaks and gaps you could filter BED-like track regions by score threshold which better matches annotations. By default fifth column is used for filtering but it is possible to change score column (e.g. containing p-value), see [Region Score Column](https://github.com/JetBrains-Research/jbr/wiki/Track-Options#region-score-column) section.
@@ -16,7 +16,7 @@ To filter BED-like tracks:
 
   ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/filter_bed_track/tune_menu_action.jp2)
 
-* After progress has finished you will get result:
+* After progress has finished you will get the result:
 
   ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/filter_bed_track/result.jp2)
 
