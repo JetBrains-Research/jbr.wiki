@@ -10,23 +10,23 @@ To filter BED-like tracks:
 * Enable Peaks Annotation Mode and Annotate confident peaks (see see [Region Score Column](https://github.com/JetBrains-Research/jbr/wiki/Track-Options#region-score-column) section)
 * Load BED-like / BigBed track (see [Load Tracks](https://github.com/JetBrains-Research/jbr/wiki/Load-Tracks) section)
 
-  ![alt text](/Users/romeo/work/git_else/jbr.wiki/images/filter_bed_track/tracks.png)
+  ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/filter_bed_track/tracks.jp2)
 
 * Select tracks and choose `Tune BED Tracks` context menu action.
 
-  ![alt text](/Users/romeo/work/git_else/jbr.wiki/images/filter_bed_track/tune_menu_action.png)
+  ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/filter_bed_track/tune_menu_action.jp2)
 
 * After progress has finished you will get result:
 
-  ![alt text](/Users/romeo/work/git_else/jbr.wiki/images/filter_bed_track/result.png)
+  ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/filter_bed_track/result.jp2)
 
   You could change filtering threshold manually using `Filter by Score..` menu action after filtering has been completed.
 
-  ![alt text](/Users/romeo/work/git_else/jbr.wiki/images/filter_bed_track/adjust_threshold.png)
+  ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/filter_bed_track/adjust_threshold.jp2)
 
 * Export filtered tracks to BED files using `Export Tuned BED Tracks Peaks...` context menu action. 
 
-  ![alt text](/Users/romeo/work/git_else/jbr.wiki/images/filter_bed_track/export.png)
+  ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/filter_bed_track/export.jp2)
 
 
 About Track
