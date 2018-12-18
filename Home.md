@@ -69,6 +69,8 @@ Advanced Features
 [Span Tuning](https://github.com/JetBrains-Research/jbr/wiki/Span-Tuning)
 -----------------------------------------------------------------------------------
 
+This section shows how to do semi-supervised peak calling in JBR.
+
 [Score Filtering](https://github.com/JetBrains-Research/jbr/wiki/Score-Filtering)
 -----------------------------------------------------------------------------------
 
