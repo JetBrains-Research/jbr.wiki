@@ -20,18 +20,18 @@ Turn On Peaks Annotations Mode
 
 Turn on peak annotations mode using `Main Menu | Annotate | Peaks Annotation Mode` or using toggle button.
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/jbr_ann_peak_ann_toggle.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/jbr_ann_peak_ann_toggle.jp2)
 
 Select Region
 --------------------------
 
 * Hold `Shift` + `Alt` (MacOS: `Shift` + `Option ⌥`) keyboard key + Hold Left Mouse Button + Move Mouse to select the region
   
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/select_peak.png)
+ ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/select_peak.jp2)
 
 E.g. annotate as "Peak Start"
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/select_peak.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/select_peak.jp2)
 
 
 Annotate Selected Region
@@ -39,11 +39,11 @@ Annotate Selected Region
 
 Select region then click on one of four label buttons or press `s`/`e`/`n`/`p` keyboard keys.
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/annotate_buttons.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/annotate_buttons.jp2)
 
 E.g. let's add `Peak Start`
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/peak_annotated.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/peak_annotated.jp2)
 
 Remove / Change Annotations
 --------------------------
@@ -54,38 +54,38 @@ Annotations track provides context menu (accessible by Mouse Right Click) which 
 * Show list of annotated chromosomes
 * Clear all annotations
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/anns_cmenu.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/anns_cmenu.jp2)
 
 Export & Import Annotations
 --------------------------
 Export / Import annotations from BED file using context menu `Import from *.bed` / `Export to *.bed` or using `Import` / `Export` buttons.
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/export_import.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/export_import.jp2)
 
 Load SPAN Model
 ---------------
 
 Load SPAN model tracks using `Main Menu | File | Load SPAN Model...`.
  
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/load_span_model_menu.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/load_span_model_menu.jp2)
 
 In order to visualize SPAN model track JBR performs peak calling using default SPAN options parameters (FDR 1.0e-6, GAP 5). Default parameters could not match your data and you need to run tuning procedure to get best result.
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/span_defaults.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/span_defaults.jp2)
 
 Tune SPAN Model
 ---------------
 Select SPAN tracks and use `Tune SPAN models` context menu action to tune SPAN models on annotated regions. Also you could use `Main Menu | Annotate | Tune SPAN Models...` action to tune all SPAN models loaded in JBR browser.
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/span_tuning_menu.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/span_tuning_menu.jp2)
 
 JBR shows progress while tuning tracks:
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/tuning_progress.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/tuning_progress.jp2)
 
 Finally you will get tuned tracks:
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/result.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/result.jp2)
 
 Export Peaks from JBR
 ---------------
@@ -97,7 +97,7 @@ About Track
 -----
 About SPAN track action includes additional information about mismatched annotations number for tuned track
 
-![alt text](/Users/romeo/work/git_else/jbr.wiki/images/span_tuning/about.png)
+![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/about.jp2)
 
 E.g. 
 ```
