@@ -55,12 +55,12 @@ This section shows how to scroll, zoom genome data and select regions.
 [Track Options](https://github.com/JetBrains-Research/jbr/wiki/Track-Options)
 -----------------------------------------------------------------------------------
 
-This section shows basic tracks operations available in context menu and how to reorder tracks.
+This section shows basic tracks operations available in track context menu and how to reorder tracks.
 
 [Genes Track View](https://github.com/JetBrains-Research/jbr/wiki/Genes-Track-View)
 -----------------------------------------------------------------------------------
 
-This sections shows Genes track features.
+This section shows Genes track features.
 
 
 Advanced Features
@@ -74,9 +74,9 @@ This section shows how to do semi-supervised peak calling in JBR.
 [Score Filtering](https://github.com/JetBrains-Research/jbr/wiki/Score-Filtering)
 -----------------------------------------------------------------------------------
 
-This section shows how to do score filtering in semi-supervised-like way.
+This section shows how to do score filtering in a semi-supervised-like way.
 
 [Tracks Overlap](https://github.com/JetBrains-Research/jbr/wiki/Tracks-Overlap)
 -----------------------------------------------------------------------------------
 
-This section demonstrates how to check tracks consistency using overlap metric.
+This section demonstrates how to check tracks consistency using tracks Overlap metric.
