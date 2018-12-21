@@ -1,8 +1,6 @@
 JBR Genome Browser Documentation
 ================================
 
-Coming soon...
-
 About
 =====
 
