@@ -25,7 +25,7 @@ Turn on peak annotations mode using `Main Menu | Annotate | Peaks Annotation Mod
 Select Region
 --------------------------
 
-* Hold `Shift` + `Alt` (MacOS: `Shift` + `Option ⌥`) keyboard key + Hold Left Mouse Button + Move Mouse to select the region
+* Hold `Shift` + `Alt` (MacOS: `Shift` + `Option ⌥`) keyboard key + Hold Left Mouse Button + Move Mouse to select the region (on Linux `Shift` + `Alt` could be a system shortcut and thus does't work here, as alternative you could use `Shift` + `Control` instead)
   
  ![alt text](https://github.com/JetBrains-Research/jbr/wiki/images/span_tuning/select_peak.jp2)
 
