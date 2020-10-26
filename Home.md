@@ -4,13 +4,13 @@ JBR Genome Browser Documentation
 About
 =====
 
-[JBR Genome Browser](https://artyomovlab.wustl.edu/aging/jbr.html) is a general purpose genome browser with integrated [semi-supervised peak calling](https://artyomovlab.wustl.edu/aging/tools.html) support using [SPAN](https://artyomovlab.wustl.edu/aging/span.html). The browser is optimized to work with large session containing BigWig and BigBed tracks.
+[JBR Genome Browser](https://research.jetbrains.org/groups/biolabs/tools/jbr-genome-browser) is a general purpose genome browser with integrated [semi-supervised peak calling](https://research.jetbrains.org/groups/biolabs/projects?project_id=71) support using [SPAN](https://research.jetbrains.org/groups/biolabs/tools/span-peak-analyzer). The browser is optimized to work with large session containing BigWig and BigBed tracks.
 
 
 Installation
 ============
 
-See [Installation](https://artyomovlab.wustl.edu/aging/jbr.html#jbr-installation) section at JBR home page.
+See [Installation](https://research.jetbrains.org/groups/biolabs/tools/jbr-genome-browser) section at JBR home page.
 
 Basic Features
 ==============
